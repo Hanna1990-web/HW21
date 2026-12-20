@@ -135,6 +135,6 @@ checkTemperature(
         console.log(`Сьогодні спекотно!`);
     },
     function () {
-        console.log(`Сьогодні проходолно!`);
+        console.log(`Сьогодні прохолодно!`);
     }
 );
